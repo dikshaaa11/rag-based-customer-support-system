@@ -1,0 +1,94 @@
+ABC Technologies
+Technical Manual
+
+----------------------------------------
+Login Issues
+----------------------------------------
+
+If users cannot log in:
+
+Verify email address.
+
+Reset password.
+
+Clear browser cache.
+
+Disable browser extensions.
+
+Try Incognito Mode.
+
+----------------------------------------
+Application Crash
+----------------------------------------
+
+If the application crashes:
+
+Restart the application.
+
+Update to the latest version.
+
+Clear cache.
+
+Reinstall the application.
+
+If the problem persists, collect logs and contact Technical Support.
+
+----------------------------------------
+File Upload Errors
+----------------------------------------
+
+Supported Formats:
+
+PDF
+
+DOCX
+
+PNG
+
+JPEG
+
+Maximum File Size:
+
+100 MB
+
+----------------------------------------
+Installation Requirements
+----------------------------------------
+
+Windows 10 or later
+
+macOS 12+
+
+Ubuntu 22+
+
+Minimum RAM:
+
+8 GB
+
+Recommended RAM:
+
+16 GB
+
+----------------------------------------
+Browser Support
+----------------------------------------
+
+Google Chrome
+
+Microsoft Edge
+
+Mozilla Firefox
+
+Safari
+
+----------------------------------------
+API Configuration
+----------------------------------------
+
+API Keys can be generated from:
+
+Settings → Developer → API Keys
+
+Rate Limit:
+
+100 requests/minute

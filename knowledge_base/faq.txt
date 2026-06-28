@@ -1,0 +1,75 @@
+Frequently Asked Questions
+
+----------------------------------------
+Q: How do I reset my password?
+
+A:
+Click "Forgot Password" on the login page.
+
+----------------------------------------
+Q: How can I contact support?
+
+A:
+Email:
+support@abctech.com
+
+Phone:
++1-800-555-1234
+
+----------------------------------------
+Q: How long do refunds take?
+
+A:
+Refunds are processed within 7-10 business days after approval.
+
+----------------------------------------
+Q: Can I upgrade my subscription?
+
+A:
+Yes.
+You can upgrade anytime from Billing Settings.
+
+----------------------------------------
+Q: Can I downgrade my subscription?
+
+A:
+Yes.
+The downgrade becomes effective at the next billing cycle.
+
+----------------------------------------
+Q: Is there a free trial?
+
+A:
+Yes.
+ABC Technologies offers a 14-day free trial.
+
+----------------------------------------
+Q: What payment methods are accepted?
+
+A:
+Credit Card
+
+Debit Card
+
+PayPal
+
+Wire Transfer (Enterprise)
+
+----------------------------------------
+Q: How can I change my registered email?
+
+A:
+Go to Account Settings → Profile → Change Email.
+
+----------------------------------------
+Q: How do I activate my account?
+
+A:
+Click the activation link sent to your registered email.
+
+----------------------------------------
+Q: Is my data secure?
+
+A:
+Yes.
+All customer data is encrypted using AES-256 encryption.

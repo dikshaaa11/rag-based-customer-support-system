@@ -1,0 +1,74 @@
+ABC Technologies
+Company Policy Document
+
+Version: 2026
+
+----------------------------------------
+1. Refund Policy
+----------------------------------------
+
+Refund requests are accepted only within 30 days of the original purchase.
+
+Annual subscriptions are eligible for refunds only if the request is submitted within 30 days.
+
+Monthly subscriptions are non-refundable after the billing cycle has started.
+
+All refund requests require approval from the Customer Support Manager before processing.
+
+Refunds are processed within 7-10 business days after approval.
+
+----------------------------------------
+2. Subscription Cancellation
+----------------------------------------
+
+Customers may cancel their subscriptions at any time.
+
+Cancellation requests require supervisor approval before confirmation.
+
+After cancellation, access remains active until the current billing cycle ends.
+
+----------------------------------------
+3. Account Closure
+----------------------------------------
+
+Account closure requests must be verified by the Account Support team.
+
+All customer data will be permanently deleted after 30 days.
+
+Closed accounts cannot be restored.
+
+Account closure requires supervisor approval.
+
+----------------------------------------
+4. Compensation Requests
+----------------------------------------
+
+Compensation requests are reviewed individually.
+
+Only the Customer Success Manager may approve compensation.
+
+----------------------------------------
+5. Customer Support Hours
+----------------------------------------
+
+Support Hours:
+Monday - Friday
+9:00 AM - 6:00 PM (UTC)
+
+Emergency technical support is available 24/7.
+
+----------------------------------------
+6. Data Privacy
+----------------------------------------
+
+Customer data is encrypted using AES-256 encryption.
+
+ABC Technologies complies with GDPR and SOC2 standards.
+
+----------------------------------------
+7. Password Reset
+----------------------------------------
+
+Password reset requests do not require supervisor approval.
+
+Customers receive a password reset email after identity verification.

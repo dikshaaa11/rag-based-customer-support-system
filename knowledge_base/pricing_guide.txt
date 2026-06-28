@@ -1,0 +1,82 @@
+ABC Technologies
+Pricing Guide
+
+----------------------------------------
+Starter Plan
+----------------------------------------
+
+Price:
+$15/month
+
+Features:
+
+1. Up to 5 Users
+2. 20 GB Cloud Storage
+3. Email Support
+4. Standard Analytics
+
+----------------------------------------
+Professional Plan
+----------------------------------------
+
+Price:
+$35/month
+
+Features:
+
+1. Up to 25 Users
+2. 200 GB Storage
+3. Priority Email Support
+4. Dashboard Customization
+5. Workflow Automation
+
+----------------------------------------
+Business Plan
+----------------------------------------
+
+Price:
+$80/month
+
+Features:
+
+1. Unlimited Users
+2. 1 TB Storage
+3. Phone Support
+4. API Access
+5. Advanced Analytics
+6. Team Management
+7. Single Sign-On
+
+----------------------------------------
+Enterprise Plan
+----------------------------------------
+
+Custom Pricing
+
+Features:
+
+Dedicated Account Manager
+
+Unlimited Storage
+
+Premium Support
+
+Custom Integrations
+
+On-premise Deployment
+
+Security Audits
+
+----------------------------------------
+Annual Subscription Discount
+----------------------------------------
+
+Annual billing receives a 20% discount.
+
+----------------------------------------
+Free Trial
+----------------------------------------
+
+14-day free trial.
+
+No credit card required.
